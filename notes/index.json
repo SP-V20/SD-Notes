@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "mxj9uc5p7mhp",
+      "title": "Load Balancing",
+      "file": "load-balancing.html"
+    },
+    {
+      "id": "mxj9uc5ppqay",
+      "title": "Caching",
+      "file": "caching.html"
+    },
+    {
+      "id": "mxj9uc5ptsha",
+      "title": "Database Sharding",
+      "file": "database-sharding.html"
+    },
+    {
+      "id": "mxj9uc5p4u1m",
+      "title": "CAP Theorem",
+      "file": "cap-theorem.html"
+    }
+  ]
+}
